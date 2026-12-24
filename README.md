@@ -1,6 +1,6 @@
 # Magic Eraser
 
-A local CPU command-line image repair tool maintained by CacheTide. Paint a mask over an unwanted region and let the Big LaMa model fill that area using its surroundings. The script keeps every unmasked RGB pixel and writes a new PNG.
+A local CPU command-line image repair tool. Paint a mask over an unwanted region and let the Big LaMa model fill that area using its surroundings. The script keeps every unmasked RGB pixel and writes a new PNG.
 
 ## Setup
 
